@@ -1,0 +1,20 @@
+#!/bin/bash
+
+# Create React + Vite project
+npm create vite@latest panchtarni-flour -- --template react
+cd panchtarni-flour
+
+# Install dependencies
+npm install
+
+# Install additional packages
+npm install react-router-dom framer-motion @emailjs/browser lucide-react
+
+# Install Tailwind CSS
+npm install -D tailwindcss postcss autoprefixer
+npx tailwindcss init -p
+
+# Install shadcn/ui
+npx shadcn-ui@latest init
+
+echo "Project setup complete!"
